@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "RestoRank Bridge",
+    "slug": "restorank-bridge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FF6B6B"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ai.restorank.bridge"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FF6B6B"
+      },
+      "package": "ai.restorank.bridge"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ]
+  }
+}
